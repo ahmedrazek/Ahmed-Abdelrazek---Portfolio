@@ -9,7 +9,7 @@ export const site: Site = {
       "I take a customer's problem and ship it to production: AI, backend and full-stack.",
     photo: "/ahmed.jpg",
     about: [
-      "I'm a software engineer who starts from the business problem and stays with it into production. I've built generative AI into real workflows, from support ticket triage to marketing automation, using Claude API tool calling, LangChain agents and MCP servers.",
+      "I'm a customer-facing software engineer: I gather requirements, demo what I build, and support it after launch. I've built generative AI into real workflows, from support ticket triage to marketing automation, using Claude API tool calling, LangChain agents and MCP servers.",
       "I'm comfortable walking into code and products I didn't write. I took over a backend from an outsourced team and hardened it, and built a travel and visa platform end to end: website, operations dashboard and infrastructure.",
       "I didn't start in tech. I studied dentistry at Assiut University and worked as a dentist for almost three years. In 2023 I switched careers, joined ITI's 9-month program, and I've been building backends and full-stack systems ever since. Today I'm a senior backend engineer at Sahl Solutions, working on apps for the Saudi market.",
     ],
@@ -57,11 +57,11 @@ export const site: Site = {
       problem:
         "A Riyadh travel company running group trips and visa applications needed one platform for bookings, payments and visa processing.",
       built: [
+        "Gathered requirements from the Camino team, demoed features, automated manual work and supported users after launch.",
         "Visa application system built from scratch: a 9-stage processing pipeline, an operations dashboard and WhatsApp status updates.",
         "Visa photo capture with in-browser face detection (MediaPipe) that checks quality and crops to the required size.",
         "An MCP server that lets the team ask an AI assistant about trips, bookings, visas and payments, read-only.",
         "Booking and payments with deposits, installments, coupons and a wallet, on MyFatoorah and Tamara, synced to Daftra.",
-        "Infrastructure on DigitalOcean and Vercel, with server-side analytics.",
       ],
       stack: [
         "Node.js",
@@ -135,6 +135,7 @@ export const site: Site = {
       problem:
         "The agent had to act on users' ad accounts, not just answer questions about them.",
       built: [
+        "Worked directly with clients to gather requirements, demo new features and collect feedback.",
         "Replaced direct marketing API integrations with LangChain tools, so the agent calls external APIs on the user's behalf.",
         "A queue-based pipeline handling tens of thousands of marketing API documents a day.",
         "Fixed N+1 queries and batched requests to cut response time.",
@@ -153,6 +154,7 @@ export const site: Site = {
       problem:
         "Agencies work across ad platforms that each have their own API, limits and data shape, and needed one layer over all of them.",
       built: [
+        "Turned clients' manual processes into product features and supported them after launch.",
         "A portal and API layer over the Google, Meta and TikTok marketing APIs.",
         "Redis caching, job queues and rate limiting to stay inside each platform's limits.",
         "AWS setup (ECR, ALB across two instances) with rolling deploys for zero downtime.",
@@ -238,7 +240,7 @@ export const site: Site = {
       company: "Scalvo (Otomatika.ai)",
       title: "Software Engineer",
       period: "Jun 2025 – Jul 2026",
-      line: "Backend for AI marketing products: ad platform integrations, AI reports and an AI agent.",
+      line: "Worked directly with clients on AI marketing products: ad platform integrations, AI reports and an AI agent.",
     },
     {
       company: "Red Software Development",
@@ -278,6 +280,6 @@ export const site: Site = {
     linkedin: "https://www.linkedin.com/in/ahmed-abdelrazek-khalifa/",
     github: "https://github.com/ahmedrazek",
     cvPath: "/ahmed-abdelrazek-cv.pdf",
-    cvUrl: "https://drive.google.com/file/d/1Dloe3CKDKg7_dYgqEDNUUkkBkPwDNGhE/view",
+    cvUrl: "https://drive.google.com/file/d/1cpMMkB6OkLKo5CNA4G23HJ_WGRAOhzkN/view",
   },
 };

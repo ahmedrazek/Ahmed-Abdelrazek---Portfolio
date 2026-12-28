@@ -41,7 +41,7 @@ const noLink = { ...site.contact, cvUrl: undefined };
 test("cv link wins over everything", () => {
   touch("ahmed-abdelrazek-cv.pdf");
   expect(resolveCvHref(site.contact, tmp)).toBe(
-    "https://drive.google.com/file/d/1Dloe3CKDKg7_dYgqEDNUUkkBkPwDNGhE/view"
+    "https://drive.google.com/file/d/1cpMMkB6OkLKo5CNA4G23HJ_WGRAOhzkN/view"
   );
 });
 

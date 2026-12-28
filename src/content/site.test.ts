@@ -125,3 +125,10 @@ test("CV skills added", () => {
   expect(site.skills).toContain("RAG");
   expect(site.skills).toContain("LLM evals");
 });
+
+test("client-facing work from the CV is shown", () => {
+  for (const slug of ["camino", "tryautomatik", "adlyfy"]) {
+    const p = site.projects.find((p) => p.slug === slug)!;
+    expect(p.built.join(" ")).toMatch(/requirements|clients/);
+  }
+});
