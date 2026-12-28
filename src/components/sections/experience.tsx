@@ -25,6 +25,15 @@ export const Experience = ({ roles }: { roles: Role[] }) => {
                 </span>
               </div>
               <p className="text-white/70 mt-1">{role.title}</p>
+              {role.headlines && (
+                <ul className="mt-3 space-y-1">
+                  {role.headlines.map((headline) => (
+                    <li key={headline} className="text-lg md:text-2xl font-semibold text-white">
+                      {headline}
+                    </li>
+                  ))}
+                </ul>
+              )}
               <p className="text-white/50 mt-2 max-w-2xl">{role.line}</p>
             </Transition>
           </li>

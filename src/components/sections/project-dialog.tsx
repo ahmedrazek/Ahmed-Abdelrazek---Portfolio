@@ -82,7 +82,7 @@ export const ProjectDialog = ({
         aria-labelledby={titleId}
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
-        className="relative flex flex-col bg-[#0f0f12] border border-white/10 w-full max-w-3xl max-h-[90dvh] overflow-hidden rounded-3xl"
+        className="relative flex flex-col bg-[var(--surface)] border border-white/10 w-full max-w-3xl max-h-[90dvh] overflow-hidden rounded-3xl"
       >
         <button
           ref={closeRef}

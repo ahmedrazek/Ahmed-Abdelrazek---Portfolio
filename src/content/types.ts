@@ -10,6 +10,7 @@ export type Project = {
   problem: string;
   built: string[];
   result?: string;
+  featured?: { order: number; headline: string };
   stack: string[];
   liveUrl?: string;
 };
@@ -24,6 +25,7 @@ export type Role = {
   title: string;
   period: string;
   line: string;
+  headlines?: string[];
 };
 
 export type Offer = { title: string; detail: string };

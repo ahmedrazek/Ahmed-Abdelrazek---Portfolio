@@ -10,6 +10,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // "white" is the ink colour and "black" its opposite; both flip in light mode.
+        white: "rgb(var(--ink) / <alpha-value>)",
+        black: "rgb(var(--paper) / <alpha-value>)",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {

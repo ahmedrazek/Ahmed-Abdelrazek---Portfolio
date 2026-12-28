@@ -27,7 +27,7 @@ test("section headings are h2", () => {
 });
 
 test("project cards keep headings and lists outside the button", () => {
-  const html = renderToStaticMarkup(<Work items={[item]} />);
+  const html = renderToStaticMarkup(<Work items={[{ ...item, project: site.projects[3] }]} />);
   const buttons = html.match(/<button[\s\S]*?<\/button>/g) ?? [];
   expect(buttons.length).toBeGreaterThan(0);
   for (const b of buttons) expect(b).not.toMatch(/<(h3|ul|li|p)\b/);
@@ -68,4 +68,12 @@ test("dialog shows a Result heading only when the project has one", () => {
   expect(render("Shipped it.")).toContain(">Result</h3>");
   expect(render("Shipped it.")).toContain("Shipped it.");
   expect(render()).not.toContain(">Result</h3>");
+});
+
+test("featured project is shown open, without a pop-up button", () => {
+  const featured = site.projects.find((p) => p.slug === "saldwich")!;
+  const html = renderToStaticMarkup(<Work items={[{ project: featured, media: { cover: null, gallery: [] } }]} />);
+  expect(html).toContain(featured.featured!.headline);
+  expect(html).toContain(featured.built[0].slice(0, 20));
+  expect(html).not.toContain('aria-haspopup="dialog"');
 });

@@ -132,3 +132,22 @@ test("client-facing work from the CV is shown", () => {
     expect(p.built.join(" ")).toMatch(/requirements|clients/);
   }
 });
+
+test("three case studies, in order, each with a headline", () => {
+  const featured = site.projects
+    .filter((p) => p.featured)
+    .sort((a, b) => a.featured!.order - b.featured!.order);
+  expect(featured.map((p) => p.slug)).toEqual(["saldwich", "camino", "droobna"]);
+  for (const p of featured) expect(p.featured!.headline.length).toBeGreaterThan(10);
+});
+
+test("opening line leads with the result", () => {
+  expect(site.profile.tagline).toContain("70%");
+});
+
+test("roles with CV results show one or two headlines", () => {
+  for (const r of site.experience.filter((r) => r.company !== "Upwork")) {
+    expect(r.headlines!.length).toBeGreaterThanOrEqual(1);
+    expect(r.headlines!.length).toBeLessThanOrEqual(2);
+  }
+});

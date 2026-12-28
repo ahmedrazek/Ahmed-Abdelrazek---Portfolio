@@ -6,7 +6,7 @@ export const site: Site = {
     greeting: "Hello, I'm Ahmed",
     title: "Forward Deployed Engineer",
     tagline:
-      "I take a customer's problem and ship it to production: AI, backend and full-stack.",
+      "I put AI into real workflows. My ticket triage for a food ordering platform auto-routes 70% of its support tickets.",
     photo: "/ahmed.jpg",
     about: [
       "I'm a customer-facing software engineer: I gather requirements, demo what I build, and support it after launch. I've built generative AI into real workflows, from support ticket triage to marketing automation, using Claude API tool calling, LangChain agents and MCP servers.",
@@ -48,6 +48,7 @@ export const site: Site = {
   projects: [
     {
       slug: "camino",
+      featured: { order: 2, headline: "Bookings, visas and payments on one platform, built end to end" },
       name: "Camino",
       anonymous: false,
       role: "Lead Full Stack Engineer",
@@ -76,6 +77,7 @@ export const site: Site = {
     },
     {
       slug: "droobna",
+      featured: { order: 3, headline: "An outsourced backend, taken over and hardened" },
       name: "Droobna",
       anonymous: false,
       role: "Backend Engineer · Sahl Solutions",
@@ -105,6 +107,7 @@ export const site: Site = {
     },
     {
       slug: "saldwich",
+      featured: { order: 1, headline: "AI triage that auto-routes 70% of support tickets" },
       name: "Saldwich",
       anonymous: false,
       role: "Backend Engineer · Sahl Solutions",
@@ -113,15 +116,15 @@ export const site: Site = {
       summary:
         "Food ordering, loyalty, wallet and AI support triage for a Saudi restaurant chain.",
       problem:
-        "Money moves between the POS, the payment gateway and the wallet, and every flow has to stay correct when webhooks fail or arrive twice.",
+        "Support tickets need routing, and money moves between the POS, the payment gateway and the wallet, where every flow has to stay correct when webhooks fail or arrive twice.",
       built: [
+        "AI support-ticket triage on the Claude API with tool calling, a prompt-injection check and a test set every prompt change must pass.",
         "Loyalty points with an expiry ledger, and a customer wallet.",
         "POS (Foodics) and payment (Tap, Apple Pay) integrations with idempotent, HMAC-verified webhooks and retries.",
-        "AI support-ticket triage on the Claude API with tool calling, a prompt-injection check and a test set every prompt change must pass.",
         "In-app Stories CMS and abandoned-cart reminders.",
       ],
       result:
-        "AI triage auto-routes 70% of support tickets. The platform migrated its order and points history with zero loss.",
+        "The platform migrated its order and points history with zero loss.",
       stack: ["NestJS", "MongoDB", "Redis", "BullMQ", "AWS", "Claude API"],
     },
     {
@@ -226,24 +229,28 @@ export const site: Site = {
   experience: [
     {
       company: "Sahl Solutions",
+      headlines: ["70% of support tickets auto-routed", "Order and points history migrated with zero loss"],
       title: "Senior Software Engineer",
       period: "Aug 2026 – present",
       line: "Backend for client apps in Saudi Arabia: ride-hailing, food ordering and food safety.",
     },
     {
       company: "Camino",
+      headlines: ["Travel and visa platform built end to end", "Claude can read bookings through an MCP server"],
       title: "Lead Full Stack Engineer",
       period: "Mar 2026 – Nov 2026",
       line: "Built a travel and visa platform end to end: API, website, operations dashboard and servers.",
     },
     {
       company: "Scalvo (Otomatika.ai)",
+      headlines: ["Infrastructure that powers 3 products", "Zero-downtime rolling deploys"],
       title: "Software Engineer",
       period: "Jun 2025 – Jul 2026",
       line: "Worked directly with clients on AI marketing products: ad platform integrations, AI reports and an AI agent.",
     },
     {
       company: "Red Software Development",
+      headlines: ["Owned a bill-splitting app's backend and dashboard"],
       title: "Software Engineer",
       period: "Jun 2024 – May 2025",
       line: "Full-stack web apps for UK clients, including payments with Stripe, GoCardless and Clover.",

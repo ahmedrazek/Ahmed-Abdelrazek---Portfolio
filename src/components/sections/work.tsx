@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useCursorVariants } from "@/utils/context";
 import { SectionHeading, SlideIn, Transition } from "../ui";
+import { CaseStudy } from "./case-study";
 import { ProjectCover } from "./project-cover";
 import { ProjectDialog, WorkItem } from "./project-dialog";
 
@@ -12,6 +13,10 @@ export const Work = ({ items }: { items: WorkItem[] }) => {
   const [open, setOpen] = useState<WorkItem | null>(null);
   const close = useCallback(() => setOpen(null), []);
   const { setVariant } = useCursorVariants();
+  const featured = items
+    .filter((i) => i.project.featured)
+    .sort((a, b) => a.project.featured!.order - b.project.featured!.order);
+  const rest = items.filter((i) => !i.project.featured);
 
   return (
     <section id="work" className="px-4 md:px-16 py-20 relative">
@@ -20,8 +25,13 @@ export const Work = ({ items }: { items: WorkItem[] }) => {
         <br />
         <SlideIn>work</SlideIn>
       </SectionHeading>
+      <div className="space-y-16 md:space-y-24 mb-16 md:mb-24 empty:mb-0">
+        {featured.map((item, i) => (
+          <CaseStudy key={item.project.slug} item={item} flip={i % 2 === 1} />
+        ))}
+      </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {items.map((item, i) => (
+        {rest.map((item, i) => (
           <Transition
             key={item.project.slug}
             transition={{ delay: 0.1 * (i % 3) }}

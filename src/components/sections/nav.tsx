@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { TextReveal } from "../ui";
+import { ThemeToggle } from "../theme/theme-toggle";
 
 const links = [
   { label: "Work", href: "#work" },
@@ -44,7 +45,9 @@ export const Nav = ({ cvHref }: { cvHref: string }) => {
             </li>
           ))}
         </ul>
-        <div className="hidden md:block">{cvButton}</div>
+        <div className="flex items-center gap-3">
+          <div className="hidden md:block">{cvButton}</div>
+          <ThemeToggle />
         <button
           className="md:hidden text-white"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -53,6 +56,7 @@ export const Nav = ({ cvHref }: { cvHref: string }) => {
         >
           {open ? <X /> : <Menu />}
         </button>
+        </div>
       </nav>
       <AnimatePresence>
         {open && (

@@ -39,7 +39,7 @@ export const PageLoad = ({ setHideLoader }: PageLoadProps) => {
         </span>
         <div className="flex flex-col max-md:justify-between max-md:h-full">
           <p className="text-3xl md:text-5xl w-full md:w-2/5">
-            Senior backend engineer. Backend, full-stack and AI, end to end.
+            Forward Deployed Engineer. AI, backend and full-stack, end to end.
           </p>
           <div className="flex justify-between items-end">
             <span className="text-white/30">Loading...</span>

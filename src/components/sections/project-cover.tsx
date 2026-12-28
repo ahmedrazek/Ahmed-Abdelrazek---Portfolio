@@ -50,8 +50,8 @@ export const ProjectCover = ({
         className
       )}
     >
-      <Icon className="size-10 text-white/80" aria-hidden />
-      <span className="text-2xl md:text-3xl font-bold uppercase leading-tight text-white">
+      <Icon className="size-10 text-[#fff]/80" aria-hidden />
+      <span className="text-2xl md:text-3xl font-bold uppercase leading-tight text-[#fff]">
         {project.name}
       </span>
     </div>

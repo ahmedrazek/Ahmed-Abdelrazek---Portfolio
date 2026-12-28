@@ -62,7 +62,7 @@ export const Cursor = () => {
 
   return (
     <motion.div
-      className="fixed top-0 left-0 bg-white mix-blend-difference z-50 rounded-full pointer-events-none grid place-items-center max-md:hidden"
+      className="fixed top-0 left-0 bg-[#fff] mix-blend-difference z-50 rounded-full pointer-events-none grid place-items-center max-md:hidden"
       variants={variants}
       animate={variant}
       style={{
@@ -71,7 +71,7 @@ export const Cursor = () => {
       }}
     >
       {variant === "PROJECT" && (
-        <div className="text-black">
+        <div className="text-[#000]">
           <ArrowUpRight size={28} />
         </div>
       )}
