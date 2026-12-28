@@ -117,7 +117,7 @@ export const ProjectDialog = ({
             </div>
             <div>
               <h3 className="text-sm uppercase tracking-widest text-white/40">
-                What I built
+                What I shipped
               </h3>
               <ul className="mt-2 space-y-2 list-disc pl-5 text-white/80">
                 {project.built.map((point) => (
@@ -125,6 +125,14 @@ export const ProjectDialog = ({
                 ))}
               </ul>
             </div>
+            {project.result && (
+              <div>
+                <h3 className="text-sm uppercase tracking-widest text-white/40">
+                  Result
+                </h3>
+                <p className="mt-2 text-white/80">{project.result}</p>
+              </div>
+            )}
             <ul className="flex flex-wrap gap-2" aria-label="Stack">
               {project.stack.map((tech) => (
                 <li

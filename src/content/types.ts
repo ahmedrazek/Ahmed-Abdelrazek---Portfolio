@@ -9,6 +9,7 @@ export type Project = {
   summary: string;
   problem: string;
   built: string[];
+  result?: string;
   stack: string[];
   liveUrl?: string;
 };

@@ -56,3 +56,16 @@ test("hero renders the same markup whatever the motion setting", () => {
   expect(reducedClient).toBe(server);
   expect(server).toContain("<h1");
 });
+
+test("dialog shows a Result heading only when the project has one", () => {
+  const render = (result?: string) =>
+    renderToStaticMarkup(
+      <ProjectDialog
+        item={{ ...item, project: { ...item.project, result } }}
+        onClose={() => {}}
+      />
+    );
+  expect(render("Shipped it.")).toContain(">Result</h3>");
+  expect(render("Shipped it.")).toContain("Shipped it.");
+  expect(render()).not.toContain(">Result</h3>");
+});

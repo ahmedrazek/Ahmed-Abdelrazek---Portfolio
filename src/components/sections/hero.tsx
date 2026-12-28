@@ -35,11 +35,11 @@ export const Hero = ({ profile }: { profile: Profile }) => {
           </Transition>
           <h1 className="mt-3 font-extrabold uppercase leading-[0.9] tracking-tighter text-[13vw] md:text-[9vw] text-white">
             {words.map((word) => (
-              <span key={word} className="block overflow-hidden">
+              <span key={word} className="block overflow-hidden pr-[0.08em]">
                 <SlideIn>{word}</SlideIn>
               </span>
             ))}
-            <span className="block overflow-hidden text-white/40">
+            <span className="block overflow-hidden pr-[0.08em] text-white/40">
               <SlideIn>{last}</SlideIn>
             </span>
           </h1>

@@ -94,3 +94,34 @@ test("contact", () => {
     cvPath: "/ahmed-abdelrazek-cv.pdf",
   });
 });
+
+test("positioned as Forward Deployed Engineer", () => {
+  expect(site.profile.title).toBe("Forward Deployed Engineer");
+});
+
+test("no client business volumes", () => {
+  for (const bad of ["747K", "771K", "630K", "79 bookings", "115 visa", "100 rides"]) {
+    expect(all).not.toContain(bad);
+  }
+});
+
+test("dates match the CV", () => {
+  const camino = [
+    site.projects.find((p) => p.slug === "camino")!.period,
+    site.experience.find((r) => r.company === "Camino")!.period,
+  ];
+  expect(camino).toEqual(["Mar 2026 – Nov 2026", "Mar 2026 – Nov 2026"]);
+  expect(site.experience.find((r) => r.company === "Red Software Development")!.period).toBe(
+    "Jun 2024 – May 2025"
+  );
+  expect(site.profile.about.join(" ")).not.toMatch(/I lead development at Camino/);
+});
+
+test("results only where the CV gives one", () => {
+  expect(site.projects.filter((p) => p.result).map((p) => p.slug)).toEqual(["saldwich", "adlyfy"]);
+});
+
+test("CV skills added", () => {
+  expect(site.skills).toContain("RAG");
+  expect(site.skills).toContain("LLM evals");
+});

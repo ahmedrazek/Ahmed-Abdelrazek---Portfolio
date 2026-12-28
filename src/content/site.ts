@@ -4,13 +4,14 @@ export const site: Site = {
   profile: {
     name: "Ahmed Abdelrazek",
     greeting: "Hello, I'm Ahmed",
-    title: "Senior Backend Engineer",
-    tagline: "I own products end to end: backend, full-stack and AI.",
+    title: "Forward Deployed Engineer",
+    tagline:
+      "I take a customer's problem and ship it to production: AI, backend and full-stack.",
     photo: "/ahmed.jpg",
     about: [
-      "I'm a senior backend engineer, and most of my work starts after the code is merged. I own systems in production: I watch the metrics, set up monitoring with Grafana, chase down bugs when something breaks, and write up what went wrong so it doesn't happen again.",
-      "I didn't start in tech. I studied dentistry at Assiut University and worked as a dentist for almost three years. In 2023 I switched careers, joined ITI's 9-month program, and I've been building backends and full-stack systems ever since.",
-      "Right now I'm at Sahl Solutions working on apps for the Saudi market, and I lead development at Camino, a travel and visa company in Riyadh.",
+      "I'm a software engineer who starts from the business problem and stays with it into production. I've built generative AI into real workflows, from support ticket triage to marketing automation, using Claude API tool calling, LangChain agents and MCP servers.",
+      "I'm comfortable walking into code and products I didn't write. I took over a backend from an outsourced team and hardened it, and built a travel and visa platform end to end: website, operations dashboard and infrastructure.",
+      "I didn't start in tech. I studied dentistry at Assiut University and worked as a dentist for almost three years. In 2023 I switched careers, joined ITI's 9-month program, and I've been building backends and full-stack systems ever since. Today I'm a senior backend engineer at Sahl Solutions, working on apps for the Saudi market.",
     ],
   },
 
@@ -39,6 +40,8 @@ export const site: Site = {
     "Claude API",
     "LangChain",
     "MCP",
+    "RAG",
+    "LLM evals",
     "Grafana",
   ],
 
@@ -48,11 +51,11 @@ export const site: Site = {
       name: "Camino",
       anonymous: false,
       role: "Lead Full Stack Engineer",
-      period: "Mar 2026 – present",
+      period: "Mar 2026 – Nov 2026",
       liveUrl: "https://camino-sa.com",
       summary: "Travel and visa platform for a Riyadh-based travel company.",
       problem:
-        "Camino runs group trips and visa applications and needed one platform for bookings, payments and visa processing.",
+        "A Riyadh travel company running group trips and visa applications needed one platform for bookings, payments and visa processing.",
       built: [
         "Visa application system built from scratch: a 9-stage processing pipeline, an operations dashboard and WhatsApp status updates.",
         "Visa photo capture with in-browser face detection (MediaPipe) that checks quality and crops to the required size.",
@@ -81,7 +84,7 @@ export const site: Site = {
       summary:
         "Ride-hailing app for the Saudi market that also runs food delivery on the same drivers.",
       problem:
-        "I took over a backend built by an outsourced team and had to harden it before building new features on it.",
+        "The client's backend had been built by an outsourced team. I took it over and had to harden it before building new features on it.",
       built: [
         "Security hardening across the API and realtime layer, with rate limiting and fare calculation on the server.",
         "Per-admin permissions with an audit log of every admin action.",
@@ -108,15 +111,17 @@ export const site: Site = {
       period: "Aug 2026 – present",
       liveUrl: "https://saldwich.com/ar",
       summary:
-        "Food ordering, loyalty and wallet app for a Saudi restaurant chain.",
+        "Food ordering, loyalty, wallet and AI support triage for a Saudi restaurant chain.",
       problem:
         "Money moves between the POS, the payment gateway and the wallet, and every flow has to stay correct when webhooks fail or arrive twice.",
       built: [
         "Loyalty points with an expiry ledger, and a customer wallet.",
         "POS (Foodics) and payment (Tap, Apple Pay) integrations with idempotent, HMAC-verified webhooks and retries.",
-        "Support-ticket classification on the Claude API with tool calling, a prompt-injection check and a test set every prompt change must pass.",
+        "AI support-ticket triage on the Claude API with tool calling, a prompt-injection check and a test set every prompt change must pass.",
         "In-app Stories CMS and abandoned-cart reminders.",
       ],
+      result:
+        "AI triage auto-routes 70% of support tickets. The platform migrated its order and points history with zero loss.",
       stack: ["NestJS", "MongoDB", "Redis", "BullMQ", "AWS", "Claude API"],
     },
     {
@@ -146,13 +151,14 @@ export const site: Site = {
       summary:
         "Marketing API platform that connects Google, Meta and TikTok ads in one place.",
       problem:
-        "Every ad platform has its own API, limits and data shape, and agencies needed one layer over all of them.",
+        "Agencies work across ad platforms that each have their own API, limits and data shape, and needed one layer over all of them.",
       built: [
         "A portal and API layer over the Google, Meta and TikTok marketing APIs.",
         "Redis caching, job queues and rate limiting to stay inside each platform's limits.",
         "AWS setup (ECR, ALB across two instances) with rolling deploys for zero downtime.",
-        "Observability with Grafana Cloud, later used by other internal products.",
+        "Observability with Grafana Cloud.",
       ],
+      result: "The infrastructure and observability went on to power 3 products.",
       stack: [
         "NestJS",
         "PostgreSQL",
@@ -185,31 +191,32 @@ export const site: Site = {
 
   capabilities: [
     {
-      title: "Backend",
+      title: "AI",
       items: [
-        "APIs and data models",
-        "Payments and wallets",
-        "Webhooks and queues",
-        "Multi-tenancy and permissions",
-        "Observability with Grafana",
+        "AI in real business workflows",
+        "Claude API and tool calling",
+        "LangChain agents and RAG",
+        "MCP servers",
+        "Evals and prompt-injection guarding",
       ],
     },
     {
       title: "Full-stack",
       items: [
+        "Products from requirements to production",
         "React and Next.js portals",
-        "Admin dashboards",
+        "Admin and operations dashboards",
         "Deploys on AWS, DigitalOcean and Vercel",
       ],
     },
     {
-      title: "AI",
+      title: "Backend",
       items: [
-        "Claude API",
-        "LangChain",
-        "Tool calling",
-        "MCP servers",
-        "AI agents",
+        "APIs and data models",
+        "Integrations: payments, POS and accounting",
+        "Webhooks and queues",
+        "Multi-tenancy and permissions",
+        "Observability with Grafana",
       ],
     },
   ],
@@ -224,8 +231,8 @@ export const site: Site = {
     {
       company: "Camino",
       title: "Lead Full Stack Engineer",
-      period: "Mar 2026 – present",
-      line: "Lead developer of a travel and visa platform: API, website, internal tools and servers.",
+      period: "Mar 2026 – Nov 2026",
+      line: "Built a travel and visa platform end to end: API, website, operations dashboard and servers.",
     },
     {
       company: "Scalvo (Otomatika.ai)",
@@ -236,7 +243,7 @@ export const site: Site = {
     {
       company: "Red Software Development",
       title: "Software Engineer",
-      period: "Jun 2024 – Jun 2025",
+      period: "Jun 2024 – May 2025",
       line: "Full-stack web apps for UK clients, including payments with Stripe, GoCardless and Clover.",
     },
     {
@@ -249,19 +256,19 @@ export const site: Site = {
 
   offers: [
     {
-      title: "Build your product's backend",
+      title: "Put AI into your workflow",
       detail:
-        "From data model to production: APIs, payments, integrations and deploys.",
+        "LLM features, agents and MCP servers that work with your real data and tools.",
     },
     {
-      title: "Add AI to your product",
+      title: "Take your product to production",
       detail:
-        "LLM features, agents and MCP servers that work with your real data.",
+        "From requirements to live: APIs, dashboards, integrations and deploys.",
     },
     {
-      title: "Fix and scale an existing backend",
+      title: "Take over an existing codebase",
       detail:
-        "Performance, security and monitoring for a codebase you inherited.",
+        "Performance, security and monitoring for software you inherited.",
     },
   ],
 
