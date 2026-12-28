@@ -278,5 +278,6 @@ export const site: Site = {
     linkedin: "https://www.linkedin.com/in/ahmed-abdelrazek-khalifa/",
     github: "https://github.com/ahmedrazek",
     cvPath: "/ahmed-abdelrazek-cv.pdf",
+    cvUrl: "https://drive.google.com/file/d/1Dloe3CKDKg7_dYgqEDNUUkkBkPwDNGhE/view",
   },
 };

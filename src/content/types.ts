@@ -43,6 +43,7 @@ export type Contact = {
   linkedin: string;
   github: string;
   cvPath: string;
+  cvUrl?: string;
 };
 
 export type Site = {

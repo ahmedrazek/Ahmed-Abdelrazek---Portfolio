@@ -35,6 +35,7 @@ export function resolveProjectMedia(
 }
 
 export function resolveCvHref(contact: Contact, publicDir: string): string {
+  if (contact.cvUrl) return contact.cvUrl;
   return fs.existsSync(path.join(publicDir, contact.cvPath))
     ? contact.cvPath
     : contact.linkedin;

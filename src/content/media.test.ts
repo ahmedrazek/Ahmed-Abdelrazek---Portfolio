@@ -36,11 +36,20 @@ test("anonymous project ignores files on disk", () => {
   expect(resolveProjectMedia(foodSafety, tmp)).toEqual({ cover: null, gallery: [] });
 });
 
+const noLink = { ...site.contact, cvUrl: undefined };
+
+test("cv link wins over everything", () => {
+  touch("ahmed-abdelrazek-cv.pdf");
+  expect(resolveCvHref(site.contact, tmp)).toBe(
+    "https://drive.google.com/file/d/1Dloe3CKDKg7_dYgqEDNUUkkBkPwDNGhE/view"
+  );
+});
+
 test("cv falls back to linkedin", () => {
-  expect(resolveCvHref(site.contact, tmp)).toBe(site.contact.linkedin);
+  expect(resolveCvHref(noLink, tmp)).toBe(site.contact.linkedin);
 });
 
 test("cv uses pdf when present", () => {
   touch("ahmed-abdelrazek-cv.pdf");
-  expect(resolveCvHref(site.contact, tmp)).toBe("/ahmed-abdelrazek-cv.pdf");
+  expect(resolveCvHref(noLink, tmp)).toBe("/ahmed-abdelrazek-cv.pdf");
 });
